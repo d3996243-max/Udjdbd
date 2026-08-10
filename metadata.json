@@ -1,0 +1,6 @@
+{
+  "name": "SystemVPN",
+  "description": "Минималистичный быстрый VPN клиент с авто-определением параметров и протоколов",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
